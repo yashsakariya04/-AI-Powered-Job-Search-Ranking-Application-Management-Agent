@@ -1,0 +1,232 @@
+{
+  "_comment": "Role search terms used to generate search queries. priority: 0-100 (higher = more important). max_age_days overrides global default. search_terms are the actual strings sent to job boards.",
+  "roles": [
+
+    // ── TIER 1: BIOMEDICAL ──────────────────────────────────
+    {
+      "role": "Biomedical Engineer",
+      "category": "BIOMEDICAL",
+      "tier": 1,
+      "priority": 100,
+      "max_age_days": 14,
+      "search_terms": [
+        "Biomedical Engineer",
+        "Biomedical Engineering"
+      ]
+    },
+    {
+      "role": "Clinical Engineer",
+      "category": "CLINICAL_ENGINEERING",
+      "tier": 1,
+      "priority": 100,
+      "max_age_days": 14,
+      "search_terms": [
+        "Clinical Engineer",
+        "Clinical Engineering"
+      ]
+    },
+    {
+      "role": "Medical Device Engineer",
+      "category": "MEDICAL_DEVICE",
+      "tier": 1,
+      "priority": 95,
+      "max_age_days": 14,
+      "search_terms": [
+        "Medical Device Engineer",
+        "Medical Equipment Engineer"
+      ]
+    },
+    {
+      "role": "Biomedical Service Engineer",
+      "category": "FIELD_SERVICE_MEDICAL",
+      "tier": 1,
+      "priority": 95,
+      "max_age_days": 14,
+      "search_terms": [
+        "Biomedical Service Engineer",
+        "Medical Equipment Service Engineer",
+        "Field Service Engineer Medical"
+      ]
+    },
+    {
+      "role": "Hospital Biomedical Executive",
+      "category": "HOSPITAL_BIOMEDICAL",
+      "tier": 1,
+      "priority": 92,
+      "max_age_days": 14,
+      "search_terms": [
+        "Hospital Biomedical",
+        "Biomedical Technician",
+        "Biomedical Executive"
+      ]
+    },
+    {
+      "role": "Medical Device Operations",
+      "category": "MEDICAL_DEVICE",
+      "tier": 1,
+      "priority": 90,
+      "max_age_days": 14,
+      "search_terms": [
+        "Medical Device Operations",
+        "Medical Device Executive"
+      ]
+    },
+    {
+      "role": "Medical Device Application Engineer",
+      "category": "MEDICAL_DEVICE",
+      "tier": 1,
+      "priority": 88,
+      "max_age_days": 14,
+      "search_terms": [
+        "Medical Device Application Engineer",
+        "Medical Device Support Engineer",
+        "Clinical Application Specialist"
+      ]
+    },
+
+    // ── TIER 1: QUALITY & REGULATORY ────────────────────────
+    {
+      "role": "QA Executive Medical Device",
+      "category": "QUALITY_MEDICAL_DEVICE",
+      "tier": 1,
+      "priority": 95,
+      "max_age_days": 14,
+      "search_terms": [
+        "QA Executive Medical Device",
+        "Quality Assurance Medical Device",
+        "QA Medical Equipment"
+      ]
+    },
+    {
+      "role": "Quality Control Executive Medical",
+      "category": "QUALITY_MEDICAL_DEVICE",
+      "tier": 1,
+      "priority": 93,
+      "max_age_days": 14,
+      "search_terms": [
+        "QC Executive Medical Device",
+        "Quality Control Medical",
+        "Quality Executive Healthcare"
+      ]
+    },
+    {
+      "role": "Regulatory Affairs Executive",
+      "category": "REGULATORY_AFFAIRS",
+      "tier": 1,
+      "priority": 90,
+      "max_age_days": 14,
+      "search_terms": [
+        "Regulatory Affairs Executive",
+        "Regulatory Affairs Trainee",
+        "RA Executive Medical Device"
+      ]
+    },
+    {
+      "role": "Clinical Documentation Executive",
+      "category": "CLINICAL_DOCUMENTATION",
+      "tier": 1,
+      "priority": 85,
+      "max_age_days": 10,
+      "search_terms": [
+        "Clinical Documentation Executive",
+        "Medical Documentation Executive",
+        "Clinical Data Associate"
+      ]
+    },
+
+    // ── TIER 2: HEALTHCARE / RELATED ────────────────────────
+    {
+      "role": "Healthcare Operations Executive",
+      "category": "HEALTHCARE_OPERATIONS",
+      "tier": 2,
+      "priority": 75,
+      "max_age_days": 7,
+      "search_terms": [
+        "Healthcare Operations Executive",
+        "Hospital Operations Executive"
+      ]
+    },
+    {
+      "role": "Medical Device Customer Support",
+      "category": "MEDICAL_DEVICE_SUPPORT",
+      "tier": 2,
+      "priority": 75,
+      "max_age_days": 7,
+      "search_terms": [
+        "Medical Device Customer Support",
+        "Healthcare Customer Support Executive"
+      ]
+    },
+    {
+      "role": "Clinical Operations",
+      "category": "HEALTHCARE_OPERATIONS",
+      "tier": 2,
+      "priority": 72,
+      "max_age_days": 7,
+      "search_terms": [
+        "Clinical Operations Executive",
+        "Clinical Coordinator"
+      ]
+    },
+    {
+      "role": "Healthcare Coordinator",
+      "category": "HEALTHCARE_OPERATIONS",
+      "tier": 2,
+      "priority": 68,
+      "max_age_days": 7,
+      "search_terms": [
+        "Healthcare Coordinator",
+        "Hospital Coordinator"
+      ]
+    },
+
+    // ── TIER 3: GENERAL FALLBACK ────────────────────────────
+    {
+      "role": "Operations Executive",
+      "category": "OPERATIONS",
+      "tier": 3,
+      "priority": 50,
+      "max_age_days": 5,
+      "search_terms": [
+        "Operations Executive",
+        "Operations Associate"
+      ]
+    },
+    {
+      "role": "Customer Support Executive",
+      "category": "CUSTOMER_SUPPORT",
+      "tier": 3,
+      "priority": 45,
+      "max_age_days": 5,
+      "search_terms": [
+        "Customer Support Executive",
+        "Customer Care Executive",
+        "CRM Executive"
+      ]
+    },
+    {
+      "role": "Administrative Executive",
+      "category": "ADMINISTRATION",
+      "tier": 3,
+      "priority": 40,
+      "max_age_days": 5,
+      "search_terms": [
+        "Administrative Executive",
+        "Back Office Executive",
+        "Documentation Executive"
+      ]
+    },
+    {
+      "role": "Process Associate",
+      "category": "OPERATIONS",
+      "tier": 3,
+      "priority": 35,
+      "max_age_days": 5,
+      "search_terms": [
+        "Process Associate",
+        "Coordinator",
+        "Client Support Executive"
+      ]
+    }
+  ]
+}

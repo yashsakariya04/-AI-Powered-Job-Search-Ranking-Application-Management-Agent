@@ -1,0 +1,29 @@
+{
+  "_comment": "Blacklisted companies and role keywords. Jobs matching these are rejected during hard filtering — no AI analysis performed.",
+  "blacklisted_companies": [
+    {
+      "name": "Example MLM Company",
+      "reason": "Multi-level marketing — not a legitimate employer"
+    }
+  ],
+  "blacklisted_company_keywords": [
+    "MLM",
+    "Network Marketing",
+    "Direct Selling"
+  ],
+  "blacklisted_role_keywords": [
+    "_comment: Roles containing these keywords will be hard-filtered out",
+    "Sales",
+    "Insurance Agent",
+    "Field Sales",
+    "Direct Sales",
+    "Marketing Executive",
+    "Business Development Executive",
+    "BDE",
+    "BD Executive"
+  ],
+  "blacklisted_role_keywords_strict": [
+    "_comment: EXACT substring matches — more restrictive, used for roles where partial match is risky",
+  ],
+  "override_notes": "Biomedical Sales or Medical Device Sales are NOT blocked — add specific blocking logic in hard_filter.py if needed. Generic 'Sales' is blocked."
+}

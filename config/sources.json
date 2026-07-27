@@ -1,0 +1,84 @@
+{
+  "_comment": "Job source adapter configuration. Set enabled: false to disable a source without changing code.",
+  "sources": [
+    {
+      "id": "jobspy_indeed",
+      "adapter": "JobSpyAdapter",
+      "platform": "indeed",
+      "display_name": "Indeed India (via JobSpy)",
+      "enabled": true,
+      "priority": 1,
+      "country": "India",
+      "max_results_per_query": 50,
+      "request_delay_seconds": 3,
+      "max_age_hours": 168,
+      "notes": "Primary source — good India coverage"
+    },
+    {
+      "id": "jobspy_linkedin",
+      "adapter": "JobSpyAdapter",
+      "platform": "linkedin",
+      "display_name": "LinkedIn (via JobSpy)",
+      "enabled": true,
+      "priority": 2,
+      "country": "India",
+      "max_results_per_query": 30,
+      "request_delay_seconds": 5,
+      "max_age_hours": 168,
+      "notes": "May hit 429 rate limits — handled gracefully. Source of last resort for dedup."
+    },
+    {
+      "id": "jobspy_glassdoor",
+      "adapter": "JobSpyAdapter",
+      "platform": "glassdoor",
+      "display_name": "Glassdoor (via JobSpy)",
+      "enabled": true,
+      "priority": 4,
+      "country": "India",
+      "max_results_per_query": 30,
+      "request_delay_seconds": 3,
+      "max_age_hours": 168,
+      "notes": "Supplementary source"
+    },
+    {
+      "id": "jobspy_google",
+      "adapter": "JobSpyAdapter",
+      "platform": "google",
+      "display_name": "Google Jobs (via JobSpy)",
+      "enabled": true,
+      "priority": 3,
+      "country": "India",
+      "max_results_per_query": 50,
+      "request_delay_seconds": 2,
+      "max_age_hours": 168,
+      "notes": "Good aggregated coverage of Indian job boards"
+    },
+    {
+      "id": "jooble",
+      "adapter": "JoobleAdapter",
+      "platform": "jooble",
+      "display_name": "Jooble API",
+      "enabled": true,
+      "priority": 2,
+      "country": "India",
+      "max_results_per_query": 20,
+      "request_delay_seconds": 1,
+      "max_age_hours": 168,
+      "notes": "Free REST API — good India coverage. Requires JOOBLE_API_KEY in .env"
+    },
+    {
+      "id": "adzuna",
+      "adapter": "AdzunaAdapter",
+      "platform": "adzuna",
+      "display_name": "Adzuna API",
+      "enabled": true,
+      "priority": 3,
+      "country": "in",
+      "max_results_per_query": 20,
+      "request_delay_seconds": 2,
+      "daily_limit": 250,
+      "max_age_hours": 168,
+      "notes": "250 req/day free tier. Requires ADZUNA_APP_ID and ADZUNA_APP_KEY in .env"
+    }
+  ]
+}

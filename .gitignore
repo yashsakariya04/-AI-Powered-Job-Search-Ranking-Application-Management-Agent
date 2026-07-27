@@ -1,0 +1,109 @@
+# ============================================================
+# AI Job Search Agent — .gitignore
+# ============================================================
+
+# ------ Secrets & Environment ------
+.env
+.env.local
+.env.*.local
+*.secret
+secrets/
+
+# ------ Resume Files (private candidate data) ------
+resumes/*.pdf
+resumes/*.docx
+resumes/*.doc
+resumes/*.txt
+!resumes/.gitkeep
+
+# ------ Python ------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ------ Virtual Environments ------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ------ Testing & Coverage ------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+nosetests.xml
+coverage/
+
+# ------ MyPy / Type Checking ------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ------ IDEs ------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ------ Docker ------
+# Keep compose files but ignore local overrides
+docker-compose.override.yml
+
+# ------ n8n ------
+# n8n stores credentials and data in volumes — never commit
+n8n_data/
+
+# ------ Logs ------
+logs/
+*.log
+
+# ------ Database ------
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+
+# ------ Google API Credentials ------
+credentials.json
+token.json
+service_account.json
+google_credentials*.json
+
+# ------ Temporary / Cache ------
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp

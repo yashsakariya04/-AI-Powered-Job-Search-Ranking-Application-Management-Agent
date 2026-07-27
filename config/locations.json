@@ -1,0 +1,28 @@
+{
+  "_comment": "Target search locations. Add cities here — no code changes required.",
+  "primary_locations": [
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "country": "India",
+      "country_code": "IN",
+      "aliases": ["Ahmedabad", "Amdavad"],
+      "radius_km": 25,
+      "priority": 100,
+      "enabled": true
+    },
+    {
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "country": "India",
+      "country_code": "IN",
+      "aliases": ["Gandhinagar"],
+      "radius_km": 20,
+      "priority": 95,
+      "enabled": true
+    }
+  ],
+  "secondary_locations": [],
+  "remote_acceptable": true,
+  "remote_priority": 60
+}

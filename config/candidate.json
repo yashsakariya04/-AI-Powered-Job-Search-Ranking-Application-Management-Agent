@@ -1,0 +1,109 @@
+{
+  "_comment": "Primary candidate profile. All candidate-specific data lives here — never hardcode in source code.",
+  "name": "Candidate Name",
+  "contact": {
+    "_comment": "Used for application emails and tracking. Keep accurate.",
+    "email": "candidate@email.com",
+    "phone": "+91-XXXXXXXXXX",
+    "linkedin_url": ""
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "field": "Biomedical Engineering",
+      "institution": "Institution Name",
+      "year_of_passing": 2024,
+      "percentage_or_cgpa": "X.X CGPA / XX%"
+    }
+  ],
+  "experience_years": 0,
+  "experience_description": "Fresh graduate with project and internship experience in biomedical equipment and clinical settings.",
+  "skills": {
+    "biomedical": [
+      "Medical equipment maintenance",
+      "Biomedical instrumentation",
+      "ECG machines",
+      "Patient monitoring systems",
+      "Ventilators",
+      "Infusion pumps",
+      "Defibrillators",
+      "Calibration and preventive maintenance",
+      "Equipment documentation",
+      "Hospital safety protocols"
+    ],
+    "quality_and_regulatory": [
+      "Quality control procedures",
+      "Documentation and SOP writing",
+      "CDSCO regulations (basic)",
+      "Medical device quality standards (basic)",
+      "Audit support"
+    ],
+    "software": [
+      "Microsoft Office (Word, Excel, PowerPoint)",
+      "Basic AutoCAD",
+      "MATLAB (academic)"
+    ],
+    "soft_skills": [
+      "Technical documentation",
+      "Client communication",
+      "Problem-solving",
+      "Team collaboration",
+      "Attention to detail"
+    ]
+  },
+  "certifications": [],
+  "languages": [
+    {"language": "English", "proficiency": "Professional"},
+    {"language": "Hindi", "proficiency": "Native"},
+    {"language": "Gujarati", "proficiency": "Native"}
+  ],
+  "preferred_roles": {
+    "_comment": "Tier 1 roles — highest career priority. Maps to roles.json categories.",
+    "tier1": [
+      "BIOMEDICAL",
+      "MEDICAL_DEVICE",
+      "CLINICAL_ENGINEERING",
+      "QUALITY_MEDICAL_DEVICE",
+      "REGULATORY_AFFAIRS",
+      "HOSPITAL_BIOMEDICAL",
+      "FIELD_SERVICE_MEDICAL"
+    ],
+    "tier2": [
+      "HEALTHCARE_OPERATIONS",
+      "CLINICAL_DOCUMENTATION",
+      "MEDICAL_DEVICE_SUPPORT"
+    ],
+    "tier3": [
+      "OPERATIONS",
+      "CUSTOMER_SUPPORT",
+      "ADMINISTRATION",
+      "COORDINATION"
+    ]
+  },
+  "employment_preferences": {
+    "preferred_work_modes": ["ONSITE", "HYBRID"],
+    "acceptable_work_modes": ["ONSITE", "HYBRID", "REMOTE"],
+    "preferred_employment_types": ["FULL_TIME"],
+    "acceptable_employment_types": ["FULL_TIME", "CONTRACT"],
+    "internship_acceptable": false,
+    "part_time_acceptable": false,
+    "preferred_shifts": ["GENERAL", "MORNING"],
+    "acceptable_shifts": ["GENERAL", "MORNING", "ROTATIONAL"],
+    "night_shift_acceptable": false,
+    "max_commute_minutes": 60
+  },
+  "preferred_industries": [
+    "Medical Devices",
+    "Healthcare",
+    "Hospitals",
+    "Pharmaceuticals",
+    "Diagnostics",
+    "Biomedical",
+    "Clinical Research"
+  ],
+  "resume_files": {
+    "_comment": "Filenames relative to /resumes directory.",
+    "biomedical": "biomedical_resume.pdf",
+    "operations": "operations_resume.pdf"
+  }
+}

@@ -1,0 +1,57 @@
+# ============================================================
+# AI Job Search Agent — Python Dependencies
+# NOTE: Version pins loosened for packages requiring compilation
+# (pydantic-core, lxml, orjson) so pip uses pre-built wheels
+# for your Python version instead of building from Rust/C source.
+# ============================================================
+
+# ── Web Framework ─────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# ── Data Validation ──────────────────────────────────────────
+# pydantic v2 requires pydantic-core which has Rust bindings.
+# Use >= so pip picks a wheel matching your Python version (3.13+).
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+email-validator>=2.1.0
+
+# ── Job Discovery ─────────────────────────────────────────────
+python-jobspy>=1.1.80
+
+# ── HTTP Client ───────────────────────────────────────────────
+httpx>=0.27.0
+aiohttp>=3.9.0
+tenacity>=8.4.0            # retry / exponential backoff
+
+# ── HTML Parsing ─────────────────────────────────────────────
+beautifulsoup4>=4.12.0
+lxml>=5.0.0                # C extension — wheel required
+
+# ── AI ────────────────────────────────────────────────────────
+google-generativeai>=0.7.0
+
+# ── Google Sheets & Drive ─────────────────────────────────────
+gspread>=6.1.0
+google-auth>=2.30.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.134.0
+
+# ── Resume Parsing ────────────────────────────────────────────
+pdfminer.six>=20221105
+python-docx>=1.1.0
+
+# ── Text Processing / Fuzzy Matching ─────────────────────────
+rapidfuzz>=3.9.0           # fuzzy string matching for deduplication
+python-slugify>=8.0.0      # normalize text to slugs
+
+# ── Utilities ─────────────────────────────────────────────────
+python-dotenv>=1.0.0
+structlog>=24.0.0           # structured logging
+orjson>=3.10.0              # fast JSON — Rust extension, use wheel
+python-dateutil>=2.9.0
+
+# ── Data Processing ───────────────────────────────────────────
+pandas>=2.0.0               # jobspy returns DataFrames — use latest available wheel
+numpy>=1.26.0

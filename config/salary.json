@@ -1,0 +1,47 @@
+{
+  "_comment": "Salary configuration. All values in INR. monthly = per month CTC. annual = yearly CTC.",
+  "currency": "INR",
+
+  "tier1_biomedical": {
+    "_comment": "Tier 1 biomedical roles — lower salary still acceptable due to career value",
+    "minimum_monthly": 15000,
+    "preferred_monthly": 25000,
+    "excellent_monthly": 40000,
+    "salary_score_logic": "career_adjusted"
+  },
+
+  "tier2_healthcare": {
+    "_comment": "Tier 2 healthcare-adjacent roles",
+    "minimum_monthly": 18000,
+    "preferred_monthly": 28000,
+    "excellent_monthly": 45000,
+    "salary_score_logic": "standard"
+  },
+
+  "tier3_general": {
+    "_comment": "Tier 3 fallback roles — require higher salary to compensate for lower career value",
+    "minimum_monthly": 20000,
+    "preferred_monthly": 30000,
+    "excellent_monthly": 50000,
+    "salary_score_logic": "standard"
+  },
+
+  "global_minimum_monthly": 12000,
+
+  "salary_score_rules": {
+    "_comment": "How salary_score (0-100) is computed based on ratio to preferred salary",
+    "below_minimum": 0,
+    "at_minimum": 30,
+    "at_preferred": 80,
+    "at_excellent": 100,
+    "undisclosed_penalty": 40,
+    "_note": "undisclosed_penalty is the score given when salary is not disclosed. Set to 40 to avoid heavily penalizing common Indian job posts that omit salary."
+  },
+
+  "normalization": {
+    "_comment": "Rules for converting between periods",
+    "annual_to_monthly_divisor": 12,
+    "lpa_to_monthly_multiplier": 83333,
+    "_note": "1 LPA = 1,00,000 INR per year = ~83,333 per month"
+  }
+}

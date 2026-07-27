@@ -1,0 +1,135 @@
+{
+  "_comment": "Preferred companies database. Companies listed here receive company_preference_score boost. Add known good employers in Ahmedabad/Gandhinagar biomedical space.",
+  "preferred_companies": [
+    {
+      "name": "Siemens Healthineers",
+      "aliases": ["Siemens Healthineers India", "Siemens Medical"],
+      "industry": "Medical Devices",
+      "priority": 100,
+      "career_growth_score": 100,
+      "salary_potential": 95,
+      "preferred_categories": ["BIOMEDICAL", "MEDICAL_DEVICE", "FIELD_SERVICE_MEDICAL"],
+      "notes": "Tier-1 global medical imaging company — excellent career foundation"
+    },
+    {
+      "name": "Philips India",
+      "aliases": ["Philips Healthcare", "Philips"],
+      "industry": "Medical Devices",
+      "priority": 98,
+      "career_growth_score": 98,
+      "salary_potential": 95,
+      "preferred_categories": ["BIOMEDICAL", "MEDICAL_DEVICE", "CLINICAL_ENGINEERING"],
+      "notes": "Major healthcare equipment MNC"
+    },
+    {
+      "name": "GE Healthcare",
+      "aliases": ["GE Medical", "GE Healthcare India"],
+      "industry": "Medical Devices",
+      "priority": 98,
+      "career_growth_score": 98,
+      "salary_potential": 95,
+      "preferred_categories": ["BIOMEDICAL", "MEDICAL_DEVICE", "FIELD_SERVICE_MEDICAL"],
+      "notes": "Major imaging and monitoring equipment manufacturer"
+    },
+    {
+      "name": "Becton Dickinson",
+      "aliases": ["BD India", "Becton Dickinson India", "BD"],
+      "industry": "Medical Devices",
+      "priority": 95,
+      "career_growth_score": 95,
+      "salary_potential": 90,
+      "preferred_categories": ["QUALITY_MEDICAL_DEVICE", "REGULATORY_AFFAIRS", "MEDICAL_DEVICE"],
+      "notes": "Medical device manufacturer — excellent for QA/Regulatory experience"
+    },
+    {
+      "name": "Abbott India",
+      "aliases": ["Abbott Laboratories", "Abbott Healthcare"],
+      "industry": "Medical Devices / Pharma",
+      "priority": 93,
+      "career_growth_score": 93,
+      "salary_potential": 90,
+      "preferred_categories": ["QUALITY_MEDICAL_DEVICE", "REGULATORY_AFFAIRS"],
+      "notes": "Diagnostics and medical devices"
+    },
+    {
+      "name": "Medtronic India",
+      "aliases": ["Medtronic"],
+      "industry": "Medical Devices",
+      "priority": 95,
+      "career_growth_score": 95,
+      "salary_potential": 92,
+      "preferred_categories": ["BIOMEDICAL", "MEDICAL_DEVICE", "CLINICAL_ENGINEERING"],
+      "notes": "Global medical device leader"
+    },
+    {
+      "name": "Zydus Hospitals",
+      "aliases": ["Zydus Hospital", "Zydus Healthcare"],
+      "industry": "Healthcare",
+      "priority": 85,
+      "career_growth_score": 80,
+      "salary_potential": 75,
+      "preferred_categories": ["HOSPITAL_BIOMEDICAL", "CLINICAL_ENGINEERING", "HEALTHCARE_OPERATIONS"],
+      "notes": "Major Gujarat hospital chain — good for hospital biomedical exposure"
+    },
+    {
+      "name": "Sterling Hospitals",
+      "aliases": ["Sterling Hospital"],
+      "industry": "Healthcare",
+      "priority": 80,
+      "career_growth_score": 75,
+      "salary_potential": 70,
+      "preferred_categories": ["HOSPITAL_BIOMEDICAL", "CLINICAL_ENGINEERING"],
+      "notes": "Ahmedabad hospital chain"
+    },
+    {
+      "name": "CIMS Hospital",
+      "aliases": ["CIMS"],
+      "industry": "Healthcare",
+      "priority": 80,
+      "career_growth_score": 75,
+      "salary_potential": 70,
+      "preferred_categories": ["HOSPITAL_BIOMEDICAL", "CLINICAL_ENGINEERING"],
+      "notes": "Ahmedabad multi-specialty hospital"
+    },
+    {
+      "name": "Sun Pharmaceutical",
+      "aliases": ["Sun Pharma"],
+      "industry": "Pharmaceuticals",
+      "priority": 75,
+      "career_growth_score": 80,
+      "salary_potential": 80,
+      "preferred_categories": ["QUALITY_MEDICAL_DEVICE", "REGULATORY_AFFAIRS"],
+      "notes": "Major pharma — QA/RA roles relevant"
+    },
+    {
+      "name": "Intas Pharmaceuticals",
+      "aliases": ["Intas Pharma", "Intas"],
+      "industry": "Pharmaceuticals",
+      "priority": 72,
+      "career_growth_score": 75,
+      "salary_potential": 75,
+      "preferred_categories": ["QUALITY_MEDICAL_DEVICE", "REGULATORY_AFFAIRS"],
+      "notes": "Gujarat pharma giant"
+    },
+    {
+      "name": "Stryker India",
+      "aliases": ["Stryker"],
+      "industry": "Medical Devices",
+      "priority": 92,
+      "career_growth_score": 92,
+      "salary_potential": 90,
+      "preferred_categories": ["MEDICAL_DEVICE", "FIELD_SERVICE_MEDICAL"],
+      "notes": "Orthopedic and surgical devices"
+    }
+  ],
+
+  "neutral_companies": [],
+
+  "company_score_rules": {
+    "_comment": "How company_preference_score is determined.",
+    "preferred_company_match": "Use priority field directly as score (0-100)",
+    "neutral_company": 50,
+    "unknown_company": 45,
+    "blacklisted_company": 0
+  }
+}

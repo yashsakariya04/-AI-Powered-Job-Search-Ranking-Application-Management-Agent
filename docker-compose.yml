@@ -1,0 +1,74 @@
+version: "3.9"
+
+# ============================================================
+# AI Job Search Agent — Docker Compose
+# Services:
+#   backend  — FastAPI (Python)
+#   n8n      — Workflow orchestration
+# ============================================================
+
+services:
+
+  # ── FastAPI Backend ────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: job_agent_backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Mount config and resumes so they can be edited without rebuilding
+      - ./config:/app/config:ro
+      - ./resumes:/app/resumes:ro
+      # Persist logs
+      - ./logs/backend:/app/logs
+    networks:
+      - job_agent_net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+  # ── n8n Workflow Orchestrator ──────────────────────────────
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: job_agent_n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=${N8N_BASIC_AUTH_ACTIVE:-true}
+      - N8N_BASIC_AUTH_USER=${N8N_BASIC_AUTH_USER:-admin}
+      - N8N_BASIC_AUTH_PASSWORD=${N8N_BASIC_AUTH_PASSWORD}
+      - N8N_ENCRYPTION_KEY=${N8N_ENCRYPTION_KEY}
+      - WEBHOOK_URL=${N8N_WEBHOOK_URL}
+      - GENERIC_TIMEZONE=Asia/Kolkata
+      - TZ=Asia/Kolkata
+      # Allow n8n to call backend over the internal Docker network
+      - BACKEND_URL=http://backend:8000
+    volumes:
+      # Persistent n8n data (credentials, workflows, execution history)
+      - n8n_data:/home/node/.n8n
+      # Import workflow JSON files on first run
+      - ./n8n/workflows:/home/node/.n8n/workflows:ro
+    networks:
+      - job_agent_net
+    depends_on:
+      backend:
+        condition: service_healthy
+
+# ── Networks ──────────────────────────────────────────────────
+networks:
+  job_agent_net:
+    driver: bridge
+
+# ── Volumes ───────────────────────────────────────────────────
+volumes:
+  n8n_data:
+    driver: local
